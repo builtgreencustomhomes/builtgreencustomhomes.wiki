@@ -102,4 +102,4 @@ Building a home is a major milestone that requires careful planning and the righ
 
 At the same time, working with experienced new home building contractors guarantees that your home is built to modern standards and designed for long-term value.
 
-Now is the time to take the next step. With the right team and a clear plan, you can turn your dream home into a reality that delivers comfort, quality, and lasting investment value. Visit Built Green Texas to explore your options and connect with trusted professionals who can bring your vision to life. **Call Now: tel:2108802588** to start planning your future home with confidence.
+Now is the time to take the next step. With the right team and a clear plan, you can turn your dream home into a reality that delivers comfort, quality, and lasting investment value. Visit Built Green Texas to explore your options and connect with trusted professionals who can bring your vision to life. **Call Now: 2108802588** to start planning your future home with confidence.
