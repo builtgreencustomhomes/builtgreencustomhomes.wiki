@@ -99,6 +99,6 @@ Green building consulting will play an increasingly important role in shaping th
 **Take the Next Step Toward Sustainable Development**
 Sustainable construction is no longer optional—it is a strategic imperative. Whether you are developing a residential property or a large-scale commercial project, integrating green building consulting ensures that your investment is future-ready.
 
-By partnering with skilled green building contractors, you gain the expertise needed to turn sustainability goals into reality. **[Call Now](https://github.com/builtgreencustomhomes/builtgreencustomhomes/wiki/2108802588)** to start building smarter and more efficiently.
+By partnering with skilled green building contractors, you gain the expertise needed to turn sustainability goals into reality. **Call Now: 2108802588** to start building smarter and more efficiently.
 
 Now is the time to embrace smarter construction practices. Visit Built Green Texas to explore how professional consulting and contracting services can help you build efficient, responsible, and high-performing structures that stand the test of time. **[Contact](mailto:info@builtgreentx.com)** the team today to begin your sustainable construction journey.
