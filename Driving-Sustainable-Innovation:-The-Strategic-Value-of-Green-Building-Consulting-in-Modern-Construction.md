@@ -97,6 +97,7 @@ The future of the construction industry is undeniably green. As environmental re
 Green building consulting will play an increasingly important role in shaping this future. Combined with the expertise of green building contractors, it will drive innovation, reduce environmental impact, and improve the quality of built environments.
 
 **Take the Next Step Toward Sustainable Development**
+
 Sustainable construction is no longer optional—it is a strategic imperative. Whether you are developing a residential property or a large-scale commercial project, integrating green building consulting ensures that your investment is future-ready.
 
 By partnering with skilled green building contractors, you gain the expertise needed to turn sustainability goals into reality. **Call Now: 2108802588** to start building smarter and more efficiently.
