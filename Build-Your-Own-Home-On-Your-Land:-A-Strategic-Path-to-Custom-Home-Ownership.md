@@ -118,4 +118,4 @@ By choosing to build your own home on your land, you unlock the ability to creat
 
 With the expertise of professional home builders who build on your land, the process becomes efficient, structured, and rewarding.
 
-Now is the time to take the next step. Explore your land, define your vision, and **Call Now tel:2108802588** to partner with experienced professionals who can bring your dream home to life. Visit Built Green Texas to begin your journey toward a fully customized, high-value home built on your land.
+Now is the time to take the next step. Explore your land, define your vision, and **Call Now: 2108802588** to partner with experienced professionals who can bring your dream home to life. Visit Built Green Texas to begin your journey toward a fully customized, high-value home built on your land.
