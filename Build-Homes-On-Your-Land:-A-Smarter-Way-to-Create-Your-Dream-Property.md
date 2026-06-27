@@ -160,13 +160,13 @@ A good builder provides:
 
 •	Reliable timelines
 
-For build on your land homes, expertise matters as much as design. [Call Now](tel:2108802588) to learn how expert guidance can simplify your home-building journey.
+For build on your land homes, expertise matters as much as design. **Call Now: 2108802588** to learn how expert guidance can simplify your home-building journey.
 
 **Turning Land into a Legacy Home**
 
 Building a home on your land is more than a construction project—it’s the creation of a long-term asset and personal legacy. It allows families to design a space that grows with them, adapts to their needs, and reflects their lifestyle.
 
-Instead of compromising with existing properties, homeowners can shape every detail from the ground up. [Contact Us](mailto:info@builtgreentx.com) today to begin creating a home designed around your vision.
+Instead of compromising with existing properties, homeowners can shape every detail from the ground up. **[Contact Us](mailto:info@builtgreentx.com)** today to begin creating a home designed around your vision.
 
 **Build Your Future with Built Green Texas**
 
