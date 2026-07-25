@@ -32,10 +32,10 @@ In addition to managing risks, consultants can also check the quality of the wor
 
 Hiring a consultant may seem like an expense, but it can actually save you money in the long run. Good planning, scheduling, reducing waste and solving problems early on can all contribute to a successful project.
 
-Working with a construction consultant can help you get the most out of your investment and avoid hidden costs that can come from poor project management. **Call Now:2108802588** to speak with an experienced construction consultant who can help guide your project from planning to completion. At the time, a good consultant can provide the guidance you need to complete your project on time, within budget and with confidence.
+Working with a construction consultant can help you get the most out of your investment and avoid hidden costs that can come from poor project management. **Call Now: 2108802588** to speak with an experienced construction consultant who can help guide your project from planning to completion. At the time, a good consultant can provide the guidance you need to complete your project on time, within budget and with confidence.
 
 Hiring a construction consultant is an investment in efficiency, quality and financial success. From planning and budgeting to risk management and project coordination, experienced consultants can help you avoid mistakes and keep your project moving forward. They can help you have an operation, better collaboration and better results for projects of all sizes.
 
-Call to Action
+**Call to Action**
 
 Are you ready to complete your construction project with confidence? Partner with a construction consultant to improve your planning, control your costs and keep your project on schedule. **[Contact](mailto:info@builtgreentx.com)** our team today to learn how a good consultant can help you with a construction project.
